@@ -1,0 +1,466 @@
+\documentclass{article}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage[none]{hyphenat}
+
+% Python code formatting
+\lstdefinestyle{pythonstyle}{
+    language=Python,
+    basicstyle=\ttfamily\footnotesize,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!70!black},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    stepnumber=1,
+    numbersep=8pt,
+    showstringspaces=false,
+    breaklines=true,
+    frame=single,
+    tabsize=4,
+    captionpos=b
+}
+
+\title{Exploratory Data Analysis}
+\author{Isabel Campuzano, Harsh Dhabalia, Kashish Panchal, Mughil Saravanakumar} 
+
+
+\begin{document}
+
+\maketitle
+
+\section{Summary Statistics}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Summary Statistics for Quantitative Variables}
+\label{tab:summary-statistics}
+\begin{tabular}{lrrrrrrl}
+\hline
+Variable & Median & Mean & Mode & SD & IQR & Range & n \\
+\hline
+Courses per semester         & 5 & 4.58 & 5 & 0.66 & 1.00 & (2.00, 6.00)  & 66 \\
+Deadline distribution       & 1 & 1.61 & 1 & 0.78 & 1.00 & (1.00, 3.00)  & 66 \\
+Study routine               & 1 & 1.79 & 1 & 0.92 & 2.00 & (1.00, 4.00)  & 66 \\
+Stress (exam-heavy)         & 8 & 7.86 & 9 & 1.52 & 2.00 & (4.00, 10.00) & 66 \\
+Fairness (exam-heavy)       & 5 & 4.73 & 3 & 2.16 & 3.00 & (1.00, 10.00) & 66 \\
+Fairness (non-exam)         & 7 & 7.05 & 8 & 2.04 & 2.00 & (1.00, 10.00) & 66 \\
+Expected grade (exam-heavy) & 2 & 1.95 & 2 & 0.87 & 1.00 & (1.00, 4.00)  & 66 \\
+Expected grade (non-exam)  & 1 & 1.38 & 1 & 0.67 & 1.00 & (1.00, 4.00)  & 66 \\
+Control (exam-heavy)        & 6 & 5.91 & 8 & 1.99 & 4.00 & (1.00, 10.00) & 66 \\
+Competing deadlines         & 8 & 7.56 & 8 & 1.91 & 1.00 & (2.00, 10.00) & 66 \\
+\hline
+\end{tabular}
+\end{table}
+
+\noindent
+The responses indicate relatively high perceived stress during exam-heavy periods
+(mean = 7.86, median = 8) and frequent competing deadlines (mean = 7.56,
+median = 8). Fairness ratings were lower for exam-heavy periods (mean = 4.73)
+than for non-exam periods (mean = 7.05). The standard deviations show more
+variation in fairness ratings (SD = 2.04--2.16) and perceived control
+(SD = 1.99) than in study routine (SD = 0.92) or expected grades
+(SD = 0.67--0.87). Overall, these statistics summarize the sample's responses;
+they do not by themselves establish the shape of the distributions or explain
+why respondents answered as they did.
+\section{Plots and Outliers}
+ 
+\subsection{Perceived Fairness: Exam-Heavy vs. Non-Exam-Heavy Courses}
+We created a boxplot to compare fairness scores between exam-heavy and non-exam-heavy courses to see how students view grading across different course structures (Figure~\ref{fig:rq1_fairness}).
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{rq1_fairness_bloxplot.png}
+    \caption{Boxplot comparing perceived fairness scores between exam-heavy and non-exam-heavy course structures. A couple of low outliers appear in non-exam courses, but fairness scores are generally higher for non-exam courses.}
+    \label{fig:rq1_fairness}
+\end{figure}
+ 
+\subsection{Competing Deadlines vs. Stress Level}
+We plotted stress levels against competing deadlines using a scatterplot to see if having more deadlines leads to higher stress (Figure~\ref{fig:rq2_stress}).
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{rq2_stress_scatterplot.png}
+    \caption{Scatterplot showing stress levels based on the number of competing deadlines. There are no extreme outliers, and stress levels generally increase as deadlines go up.}
+    \label{fig:rq2_stress}
+\end{figure}
+ 
+\subsection{Study Routine Proportions by Deadline Distribution}
+To evaluate how deadline spacing impacts student study habits, a contingency table (Table~\ref{tab:rq3_contingency}) and a grouped bar chart (Figure~\ref{fig:rq3_study}) were constructed to show the percentage breakdown of study routines across different deadline patterns.
+
+\begin{table}[htbp]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline
+        \textbf{Deadline Distribution} & \multicolumn{4}{c}{\textbf{Study Routine (\%})} \\ 
+        & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} \\
+        \hline
+        \textbf{1} & 55.26 & 18.42 & 26.32 & 0.00 \\
+        \textbf{2} & 50.00 & 12.50 & 31.25 & 6.25 \\
+        \textbf{3} & 50.00 & 16.67 & 33.33 & 0.00 \\
+        \hline
+    \end{tabular}
+    \caption{Contingency table showing the percentage distribution of student study routines across different deadline patterns.}
+    \label{tab:rq3_contingency}
+\end{table}
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{rq3_study_routine_barchart.png}
+    \caption{Grouped bar chart illustrating the percentage breakdown of student study routines across different deadline distribution patterns.}
+    \label{fig:rq3_study}
+\end{figure}
+ 
+\subsection{Expected Grades: Exam-Heavy vs. Non-Exam-Heavy Courses}
+We evaluated expected grade distributions across both course types using boxplots to check for differences and extreme values (Figure~\ref{fig:rq4_grades}).
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{rq4_grades_boxplot.png}
+    \caption{Boxplot comparing expected grades for exam-heavy and non-exam-heavy courses. Outliers appear at the top score of 4.0 for both course types, but the overall expected grades are almost identical.}
+    \label{fig:rq4_grades}
+\end{figure}
+
+\section{Model Assumptions}
+ 
+\hspace*{1em}\textbf{RQ1 -- Perceived Fairness}
+
+\hspace*{1em}The boxplot shows a higher median fairness rating for non-exam-heavy courses (7) than for exam-heavy courses (5). The exam-heavy group exhibits a wider interquartile range, indicating greater variability in fairness ratings. The non-exam-heavy group contains two potential low outliers. However, a boxplot alone cannot determine whether the normality assumption is satisfied. Therefore, a Q--Q plot and an examination of the paired-difference distribution should also be used to assess normality. 
+
+\bigskip 
+
+
+\textbf{RQ2 -- Exam Weight and Stress} 
+
+
+\hspace*{1em}The scatterplot shows a positive relationship between competing deadlines and stress levels, as indicated by the upward-sloping regression line. However, the data points are relatively dispersed around the line, suggesting substantial variability. This provides preliminary evidence of a positive association, but the regression coefficient and associated p-value are required to determine whether the relationship is statistically significant. It should also be noted that the plot uses competing deadlines rather than exam-weight percentage, so it does not directly address RQ2. 
+
+\bigskip
+
+\textbf{RQ3 -- Deadline Spacing and Study Consistency}
+
+\hspace*{1em}The grouped bar chart indicates that study-routine category 1 is the most common outcome across all three deadline-distribution patterns. Although the proportions differ somewhat between the patterns, the differences are not large based on visual inspection alone. A chi-square test of independence is required to determine whether there is a statistically significant association between deadline-distribution pattern and study-routine consistency.
+
+
+\bigskip 
+
+\textbf{RQ4 -- Expected Grades}
+
+\hspace*{1em}The boxplot suggests that expected grades are similar for exam-heavy and non-exam-heavy courses, although the median for exam-heavy courses appears slightly higher. Both groups contain a potential high outlier at a score of 4. Because the expected-grade responses are discrete and concentrated at only a few values, the normality assumption should be assessed carefully before applying parametric methods.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Q-Qplots.png}
+
+
+\caption {The Q-Q plot in Figure~5 indicates that the paired differences are approximately normally distributed. Most observations follow the reference line closely, with only minor deviations in the upper tail. Since no substantial departures from normality are evident, the normality assumption for the paired $t$-test is considered reasonable.} 
+\label{fig:Q-Qplots.png}
+\end{figure}
+
+
+\section{Statistical Tests}
+\subsection{Perceived Fairness Across Course Structures (RQ1)}
+A paired two-sample $t$-test was conducted to determine whether perceived fairness differed significantly between exam-heavy courses ($\ge 40\%$ final exam) and assignment-heavy courses ($\ge 60\%$ continuous work). Students reported significantly higher perceived fairness in assignment-heavy courses ($\text{Mean} = 7.05, \text{SD} = 2.04$) compared to exam-heavy courses ($\text{Mean} = 4.73, \text{SD} = 2.16$). The difference was statistically significant ($t(65) = -6.347, p < 0.001$).
+
+\textbf{Directional Conclusion:} Students perceive assignment-heavy grading structures as significantly fairer than exam-heavy structures.
+
+\subsection{Expected Grades Across Course Structures (RQ4)}
+A paired two-sample $t$-test was conducted to compare students' expected academic performance across both course structures. Students expected significantly higher grades in assignment-heavy courses ($\text{Mean} = 1.38, \text{SD} = 0.67$, corresponding to the $80\%-100\%$ range) than in exam-heavy courses ($\text{Mean} = 1.95, \text{SD} = 0.87$, corresponding to the $70\%-79\%$ range). The test yielded a statistically significant result ($t(65) = 4.709, p < 0.001$).
+
+\textbf{Directional Conclusion:} Students consistently anticipate receiving higher overall percentage grades in courses with continuous assessment structures compared to exam-heavy structures.
+
+\subsection{Assessment Deadline Spacing vs. Study Patterns (RQ3)}
+A Chi-square independence test was performed to examine the relationship between the pattern of assessment deadline distribution and the study routines of students throughout the semester. The test did not indicate a statistically significant association between deadline grouping and study consistency ($\chi^2(6) = 3.647, N = 66, p = 0.7244$).
+
+\subsection{Stress Levels in Exam-Heavy Courses (RQ2)}
+A simple linear regression was conducted to examine whether perceived fairness predicts reported stress levels in exam-heavy courses. Perceived fairness did not have a statistically significant relationship with stress levels ($\text{slope} = -0.077, \text{intercept} = 8.229, R^2 = 0.012, p = 0.379$), indicating that students' views on fairness do not reliably explain differences in their reported stress.
+
+\subsection{Advanced Analysis: Multiple Linear Regression on Expected Grades}
+A multiple linear regression was conducted to examine how multiple factors, specifically reported stress levels, assessment deadline distribution, and perceived fairness, jointly impact students' expected grades in exam-heavy courses. The overall multiple regression model was not statistically significant ($R^2 = 0.065, F(3, 62) = 1.448, p = 0.238$) at the $\alpha = 0.05$ level, meaning these combined factors don't reliably predict grade expectations in our sample.
+
+\textbf{Directional Conclusion:} When holding other variables constant, stress showed a slight positive trend with expected grades ($\text{coef} = 0.1292, p = 0.076$), though it does not have standard significance. Both deadline distribution and perceived fairness showed no meaningful relationship with expected grades.
+
+\section{Appendix}
+
+\subsection{Python Code for Summary\_Statistics.py}
+\begin{lstlisting}[style=pythonstyle]
+import pandas as pd
+
+# Read and define numeric columns
+df = pd.read_csv("Dataset - Sheet1.csv")
+
+numeric_columns = df.select_dtypes(include="number").columns
+
+
+# Calculate summary statistics for each numeric column
+statistics = {}
+for column in numeric_columns:
+    values = df[column]
+    statistics[column] = [
+        values.mean().item(),
+        values.median().item(),
+        values.mode().iloc[0].item(),
+        values.std().item(),
+        (values.quantile(0.75) - values.quantile(0.25)).item(),
+        (values.max() - values.min()).item(),
+        (values.min().item(), values.max().item()) 
+    ]
+
+# Print summary statistics as a python dictionary
+print(statistics)    
+\end{lstlisting}
+
+\subsection{Python Code for Plots.py}
+\label{app:python-code}
+
+\begin{lstlisting}[style=pythonstyle]
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+
+# Load the dataset
+df = pd.read_csv("Dataset - Sheet1.csv")
+
+# Set a clean background for plots
+sns.set_theme(style="whitegrid")
+
+# RQ1: Perceived fairness between 
+# exam-heavy and non-exam-heavy courses
+plt.figure(figsize=(8, 5))
+
+fairness_df = pd.melt(
+    df,
+    value_vars=["fairness_exam_heavy", "fairness_non_exam"],
+    var_name="Course_Structure",
+    value_name="Fairness_Score"
+)
+
+sns.boxplot(
+    x="Course_Structure",
+    y="Fairness_Score",
+    data=fairness_df,
+    palette="Set2"
+)
+
+plt.title("Perceived Fairness: Exam-Heavy vs Non Exam-Heavy")
+plt.xlabel("Course Structure")
+plt.ylabel("Fairness Score")
+plt.tight_layout()
+
+plt.savefig("rq1_fairness_bloxplot.png")
+
+plt.xticks(
+    ticks=[0, 1],
+    labels=["Exam-Heavy", "Non Exam-Heavy"]
+)
+
+plt.show()
+
+# RQ2: Relationship between competing deadlines and stress level
+plt.figure(figsize=(8, 5))
+
+sns.regplot(
+    x="competing_deadlines",
+    y="stress_level_exam_heavy",
+    data=df,
+    scatter_kws={"alpha": 0.6},
+    line_kws={"color": "blue"}
+)
+
+plt.title("Competing Deadlines vs Stress Level (Exam-Heavy)")
+plt.xlabel("Competing Deadlines")
+plt.ylabel("Stress Level (Exam-Heavy)")
+plt.tight_layout()
+
+plt.savefig("rq2_stress_scatterplot.png")
+plt.show()
+
+# RQ3: Deadline distribution and study routine
+# Create a contingency table
+contingency_table = (
+    pd.crosstab(
+        df["deadline_distribution"],
+        df["study_routine"],
+        normalize="index"
+    ) * 100
+)
+
+print("--- RQ3 Contingency Table (%) ---")
+print(contingency_table.round(2))
+
+# Visualize the results using a grouped bar chart
+contingency_table.plot(
+    kind="bar",
+    figsize=(9, 5),
+    width=0.8
+)
+
+plt.title("Study Routine Proportions by Deadline Distribution")
+plt.xlabel("Deadline Distribution Pattern")
+plt.ylabel("Percentage (%)")
+
+plt.legend(
+    title="Study Routine",
+    labels=[
+        "Concentrated Prior to Tests",
+        "Consistent Weekly",
+        "Varies by Workload",
+        "Cram Day Before"
+    ],
+    bbox_to_anchor=(1.05, 1),
+    loc="upper left"
+)
+
+plt.tight_layout()
+plt.savefig("rq3_study_routine_barchart.png")
+
+plt.xticks(
+    ticks=[0, 1, 2],
+    labels=["Clustered", "Spread Evenly", "Varies by Course"],
+    rotation=0
+)
+
+plt.show()
+
+# RQ4: Expected grades in exam-heavy and non-exam-heavy courses
+plt.figure(figsize=(8, 5))
+
+grades_df = pd.melt(
+    df,
+    value_vars=[
+        "expected_grade_exam_heavy",
+        "expected_grade_non_exam"
+    ],
+    var_name="Course_Structure",
+    value_name="Expected_Grade"
+)
+
+sns.boxplot(
+    x="Course_Structure",
+    y="Expected_Grade",
+    data=grades_df,
+    palette="Set2"
+)
+
+plt.title("Expected Grades: Exam-Heavy vs Non Exam-Heavy")
+plt.xlabel("Course Structure")
+plt.ylabel("Expected Grade (%)")
+plt.tight_layout()
+
+plt.savefig("rq4_grades_boxplot.png")
+
+plt.xticks(
+    ticks=[0, 1],
+    labels=["Exam-Heavy", "Non Exam-Heavy"]
+)
+
+plt.show()
+\end{lstlisting}
+
+\subsection{Python Code for Normality and Homogeneity tests (Normality\_Tests.py)}
+\begin{lstlisting}[style=pythonstyle]
+from scipy.stats import shapiro
+import matplotlib.pyplot as plt
+import pandas as pd
+import seaborn as sns
+from scipy.stats import probplot
+from scipy.stats import levene
+df = pd.read_csv("Dataset - Sheet1.csv")
+
+# Normality of paired differences
+differences = df["fairness_exam_heavy"] - df["fairness_non_exam"]
+differences = differences.dropna()
+
+# Shapiro-Wilk test
+stat, p_value = shapiro(differences)
+
+print("Shapiro-Wilk statistic:", stat)
+print("p-value:", p_value)
+
+if p_value > 0.05:
+    print("No significant evidence against normality.")
+else:
+    print("Evidence that the differences are not normally 
+    distributed.")
+
+# Q-Q plot
+
+
+probplot(differences, dist="norm", plot=plt)
+plt.title("Q-Q Plot of Paired Fairness Differences")
+plt.show()
+
+group1 = df["fairness_exam_heavy"].dropna()
+group2 = df["fairness_non_exam"].dropna()
+
+stat, p_value = levene(group1, group2)
+
+print("Levene statistic:", stat)
+print("p-value:", p_value)
+
+if p_value > 0.05:
+    print("Homogeneity of variance assumption is satisfied.")
+else:
+    print("Evidence that the group variances differ.")
+    \end{lstlisting}
+
+\subsection{Python Code for Statistical\_Tests.py}
+\begin{lstlisting}[style=pythonstyle]
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+from scipy import stats
+
+df = pd.read_csv("Dataset - Sheet1.csv")
+
+# Test 1: RQ1 Paired t-test (Fairness)
+t_stat_q1, p_val_q1 = stats.ttest_rel(
+    df['fairness_exam_heavy'], df['fairness_non_exam']
+)
+print(f"RQ1 Paired t-test: t = {t_stat_q1:.3f}, p = {p_val_q1:.4f}")
+
+# Test 2: RQ4 Paired t-test (Expected Grades)
+t_stat_q4, p_val_q4 = stats.ttest_rel(
+    df['expected_grade_exam_heavy'], df['expected_grade_non_exam']
+)
+print(f"RQ4 Paired t-test: t = {t_stat_q4:.3f}, p = {p_val_q4:.4f}")
+
+# Test 3: RQ3 Chi-Square Test of Independence
+contingency_table = pd.crosstab(
+    df['deadline_distribution'], df['study_routine']
+)
+chi2_stat, p_val_chi2, dof, expected = stats.chi2_contingency(
+    contingency_table
+)
+print(
+    f"RQ3 Chi-Square Test: Chi2 = {chi2_stat:.3f}, dof = {dof}, p ="
+    f" {p_val_chi2:.4f}"
+)
+
+# Test 4: RQ2 Simple Linear Regression
+slope, intercept, r_value, p_value, std_err = stats.linregress(
+    df['fairness_exam_heavy'], df['stress_level_exam_heavy']
+)
+print(
+    f"RQ2 Linear Regression: slope = {slope:.3f}, 
+    intercept = {intercept:.3f},"
+    f" R2 = {r_value**2:.3f}, p = {p_value:.4f}"
+)
+
+# Test 5: Advanced Statistical Test (Multiple Linear Regression)
+model_mult = smf.ols(
+    'expected_grade_exam_heavy ~ '
+    'stress_level_exam_heavy + '
+    'deadline_distribution + '
+    'fairness_exam_heavy', 
+    data=df
+).fit()
+print(model_mult.summary())
+\end{lstlisting}
+
+
+\end{document}

@@ -1,0 +1,30 @@
+STA304 Exploratory Data Analysis Feedback
+
+Disclaimer: in the process of constructing feedback, I recorded my audio and got AI to rephrase my feedback in a concise, clear manner so that I can mark faster + you get more detailed feedback. I did not run any of the assignments through AI.
+
+Model assumptions for linear regression
+
+For research question two, on exam weight and stress, you only look at the scatterplot to see whether the relationship appears linear. Linear regression has other assumptions. You need to check that the residual variance is homogeneous and that the residuals follow a Gaussian distribution. You did not check either.
+
+Assumption checks across the report
+
+I only see one Q-Q plot in your report. It is Figure 5, for research question one, and it indicates the paired differences are normally distributed. For research question three, I am not sure which assumptions you are checking, since you only describe the grouped bar plot. For research question four, you say the normality assumption should be assessed, but you do not assess it. The only real assumption check in the report is one Q-Q plot for one research question.
+
+Chi-square test
+
+You ran a chi-square test for fairness, but you did not check its assumptions. The expected count in each cell should be at least 5. This is a concerning gap, because the check is simple and it was not attempted.
+
+Multiple linear regression
+
+You fit a multiple linear regression and reported how well the combined model fits. I would also like to see whether each individual predictor is associated with the outcome. Report each coefficient with its p-value and confidence interval. In Python, smf.ols("stress ~ exam_weight + other_predictor", data=df).fit().summary() from statsmodels gives all of this in one table.
+
+Grade breakdown
+
+Checking Model Assumptions (0.15 / 0.4)
+A graph showcasing whether the homogeneity of variances and normality of residuals assumptions hold (0.10 / 0.3). I deducted 0.2 because there is only one Q-Q plot, for one of four research questions, and no checks of residual variance or residual normality for the regressions.
+Interpretation of whether the assumptions were violated (0.05 / 0.1). I deducted 0.05 because the assumptions for the chi-square test and the other analyses are not checked or interpreted.
+
+Computing Statistical Tests (0.35 / 0.4)
+Directional conclusions for significant effects (0.10 / 0.15). I deducted 0.05 because the multiple linear regression reports the combined model but not the individual coefficients.
+
+Total (1.70 / 2)

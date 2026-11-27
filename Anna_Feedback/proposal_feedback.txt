@@ -1,0 +1,16 @@
+You will need to email me when you have changed your survey for me to post on Piazza.
+
+Disclaimer: in the process of constructing feedback, I recorded my audio and got AI to rephrase my feedback in a concise, clear manner so that I can mark faster + you get more detailed feedback. I did not run any of the assignments through AI.
+
+Survey introduction
+You state that responses will be confidential. Please avoid that wording, because it does not accurately describe how the responses are handled. It is enough to say that you will not collect names, student numbers, or email addresses.
+
+Question 3 (number of courses)
+Question 3 asks how many courses students take in a semester and gives ranges to choose from. Please ask students to type in a number instead. This gives you exact values to work with and is easier for respondents.
+
+Rating scales
+Question 6 uses a 1 to 10 scale, which gives you a decent range of values to analyze. The rest of your questionnaire uses 1 to 5 scales, so your survey is inconsistent. A 1 to 5 scale gives you much less quantitative information than a 1 to 10 scale. Please increase your other scales to at least 1 to 7. A 1 to 10 scale would be best, since it would match your stress level question and keep the survey consistent.
+
+(-0.05 for questionnaire design)
+
+0.95/1

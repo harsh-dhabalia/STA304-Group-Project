@@ -1,0 +1,67 @@
+respondent_id,prog_of_study,courses_per_semester,deadline_distribution,study_routine,stress_level_exam_heavy,fairness_exam_heavy,fairness_non_exam,expected_grade_exam_heavy,expected_grade_non_exam,control_exam_heavy,competing_deadlines,major_list,major_text,course_load,deadline_label,study_label,expected_grade_exam_label,expected_grade_non_exam_label
+1,"2,5",4,3,1,8,5,8,3,1,5,7,Mathematics|Other,"Mathematics, Other",4 or fewer,Varies by course,Concentrated before tests,70-79%,90-100%
+2,1,4,1,2,8,10,6,1,2,10,10,Applied Statistics,Applied Statistics,4 or fewer,Clustered before tests,Consistent weekly,90-100%,80-89%
+3,"1,5",4,3,3,9,3,8,2,1,4,7,Applied Statistics|Other,"Applied Statistics, Other",4 or fewer,Varies by course,Varies with workload,80-89%,90-100%
+4,"1,3",3,1,1,7,5,9,1,1,4,7,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",4 or fewer,Clustered before tests,Concentrated before tests,90-100%,90-100%
+5,"1,4",5,2,1,9,3,10,2,1,5,8,Applied Statistics|Economics,"Applied Statistics, Economics",5 or more,Spread evenly,Concentrated before tests,80-89%,90-100%
+6,1,4,1,1,9,3,8,3,1,3,8,Applied Statistics,Applied Statistics,4 or fewer,Clustered before tests,Concentrated before tests,70-79%,90-100%
+7,3,5,1,2,8,4,7,1,1,4,6,Computer Science,Computer Science,5 or more,Clustered before tests,Consistent weekly,90-100%,90-100%
+8,"1,4",4,2,3,8,1,7,1,4,9,5,Applied Statistics|Economics,"Applied Statistics, Economics",4 or fewer,Spread evenly,Varies with workload,90-100%,Below 70%
+9,1,5,1,1,9,8,8,1,1,7,8,Applied Statistics,Applied Statistics,5 or more,Clustered before tests,Concentrated before tests,90-100%,90-100%
+10,4,4,1,1,6,6,6,2,1,5,6,Economics,Economics,4 or fewer,Clustered before tests,Concentrated before tests,80-89%,90-100%
+11,"1,2",5,1,1,10,6,8,2,1,7,9,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Concentrated before tests,80-89%,90-100%
+12,5,5,2,3,7,4,7,3,2,6,8,Other,Other,5 or more,Spread evenly,Varies with workload,70-79%,80-89%
+13,1,4,1,1,8,7,7,2,2,3,6,Applied Statistics,Applied Statistics,4 or fewer,Clustered before tests,Concentrated before tests,80-89%,80-89%
+14,"1,2",5,1,1,6,1,7,2,1,8,7,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Concentrated before tests,80-89%,90-100%
+15,5,5,1,1,9,2,10,1,1,8,10,Other,Other,5 or more,Clustered before tests,Concentrated before tests,90-100%,90-100%
+16,4,5,3,1,10,3,8,3,1,7,7,Economics,Economics,5 or more,Varies by course,Concentrated before tests,70-79%,90-100%
+17,"1, 3",5,2,4,9,3,8,1,1,6,10,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",5 or more,Spread evenly,Cram the day before,90-100%,90-100%
+18,"1,2",5,2,2,8,9,1,1,1,8,3,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Spread evenly,Consistent weekly,90-100%,90-100%
+19,1,4,2,3,6,2,8,2,1,5,3,Applied Statistics,Applied Statistics,4 or fewer,Spread evenly,Varies with workload,80-89%,90-100%
+20,1,5,1,1,9,3,7,2,1,6,8,Applied Statistics,Applied Statistics,5 or more,Clustered before tests,Concentrated before tests,80-89%,90-100%
+21,"1,2",4,1,2,4,4,6,1,1,7,4,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",4 or fewer,Clustered before tests,Consistent weekly,90-100%,90-100%
+22,"1,2",5,1,1,4,3,5,1,1,8,7,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Concentrated before tests,90-100%,90-100%
+23,1,5,2,2,5,6,4,2,3,6,2,Applied Statistics,Applied Statistics,5 or more,Spread evenly,Consistent weekly,80-89%,70-79%
+24,1,5,2,3,8,3,8,2,1,4,8,Applied Statistics,Applied Statistics,5 or more,Spread evenly,Varies with workload,80-89%,90-100%
+25,"1,3",5,1,3,9,4,10,3,2,4,8,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",5 or more,Clustered before tests,Varies with workload,70-79%,80-89%
+26,1,4,1,3,9,1,6,2,1,4,8,Applied Statistics,Applied Statistics,4 or fewer,Clustered before tests,Varies with workload,80-89%,90-100%
+27,1,5,3,2,9,3,2,1,1,5,6,Applied Statistics,Applied Statistics,5 or more,Varies by course,Consistent weekly,90-100%,90-100%
+28,"1, 3",5,1,3,4,6,6,2,1,5,8,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",5 or more,Clustered before tests,Varies with workload,80-89%,90-100%
+29,"1, 3",4,1,2,9,1,10,4,1,1,2,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",4 or fewer,Clustered before tests,Consistent weekly,Below 70%,90-100%
+30,"1, 3",5,3,3,9,2,4,1,1,4,8,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",5 or more,Varies by course,Varies with workload,90-100%,90-100%
+31,"1,2",6,3,3,10,5,5,2,1,6,10,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Varies by course,Varies with workload,80-89%,90-100%
+32,5,5,3,1,6,4,7,2,2,5,7,Other,Other,5 or more,Varies by course,Concentrated before tests,80-89%,80-89%
+33,"1,2",5,1,1,6,8,8,2,1,8,8,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Concentrated before tests,80-89%,90-100%
+34,1,5,1,3,9,5,8,3,2,3,10,Applied Statistics,Applied Statistics,5 or more,Clustered before tests,Varies with workload,70-79%,80-89%
+35,1,5,2,1,8,7,5,2,1,6,7,Applied Statistics,Applied Statistics,5 or more,Spread evenly,Concentrated before tests,80-89%,90-100%
+36,"1,4",5,1,3,7,3,6,4,3,5,6,Applied Statistics|Economics,"Applied Statistics, Economics",5 or more,Clustered before tests,Varies with workload,Below 70%,70-79%
+37,"1,4",4,1,3,10,4,7,2,1,5,10,Applied Statistics|Economics,"Applied Statistics, Economics",4 or fewer,Clustered before tests,Varies with workload,80-89%,90-100%
+38,5,5,1,1,7,7,8,2,1,7,8,Other,Other,5 or more,Clustered before tests,Concentrated before tests,80-89%,90-100%
+39,2,5,2,1,9,5,5,1,1,8,8,Mathematics,Mathematics,5 or more,Spread evenly,Concentrated before tests,90-100%,90-100%
+40,"1,2",5,1,2,7,5,8,2,1,8,8,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Consistent weekly,80-89%,90-100%
+41,"1,2",5,1,1,8,2,2,2,2,7,8,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Concentrated before tests,80-89%,80-89%
+42,"1,2",4,1,1,7,2,3,2,2,6,8,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",4 or fewer,Clustered before tests,Concentrated before tests,80-89%,80-89%
+43,5,4,2,1,10,6,10,3,2,8,8,Other,Other,4 or fewer,Spread evenly,Concentrated before tests,70-79%,80-89%
+44,5,4,2,1,6,7,9,3,3,6,8,Other,Other,4 or fewer,Spread evenly,Concentrated before tests,70-79%,70-79%
+45,1,4,2,1,8,6,8,3,2,8,8,Applied Statistics,Applied Statistics,4 or fewer,Spread evenly,Concentrated before tests,70-79%,80-89%
+46,"1,2",4,3,1,9,1,8,2,1,4,8,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",4 or fewer,Varies by course,Concentrated before tests,80-89%,90-100%
+47,1,4,3,1,8,5,9,2,1,4,10,Applied Statistics,Applied Statistics,4 or fewer,Varies by course,Concentrated before tests,80-89%,90-100%
+48,"1,4",2,1,1,8,4,7,1,1,4,7,Applied Statistics|Economics,"Applied Statistics, Economics",4 or fewer,Clustered before tests,Concentrated before tests,90-100%,90-100%
+49,1,4,1,2,10,5,5,4,1,10,7,Applied Statistics,Applied Statistics,4 or fewer,Clustered before tests,Consistent weekly,Below 70%,90-100%
+50,5,4,3,2,9,3,9,4,1,1,10,Other,Other,4 or fewer,Varies by course,Consistent weekly,Below 70%,90-100%
+51,1,4,1,1,6,8,6,1,2,8,10,Applied Statistics,Applied Statistics,4 or fewer,Clustered before tests,Concentrated before tests,90-100%,80-89%
+52,"1,2",5,1,1,9,4,7,1,2,8,9,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Concentrated before tests,90-100%,80-89%
+53,"1,4",5,1,2,8,6,6,1,1,8,8,Applied Statistics|Economics,"Applied Statistics, Economics",5 or more,Clustered before tests,Consistent weekly,90-100%,90-100%
+54,"1,3",5,2,3,6,5,7,1,1,7,8,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",5 or more,Spread evenly,Varies with workload,90-100%,90-100%
+55,5,5,1,1,10,8,10,2,2,8,8,Other,Other,5 or more,Clustered before tests,Concentrated before tests,80-89%,80-89%
+56,"1,2",5,1,3,7,7,7,2,3,6,5,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Varies with workload,80-89%,70-79%
+57,"2,3",4,1,3,8,4,6,1,1,7,10,Mathematics|Computer Science,"Mathematics, Computer Science",4 or fewer,Clustered before tests,Varies with workload,90-100%,90-100%
+58,1,5,2,1,8,7,9,2,1,3,10,Applied Statistics,Applied Statistics,5 or more,Spread evenly,Concentrated before tests,80-89%,90-100%
+59,"1,2",5,1,3,7,6,4,2,1,6,9,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Varies with workload,80-89%,90-100%
+60,"1,2",4,1,1,7,6,7,2,1,6,5,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",4 or fewer,Clustered before tests,Concentrated before tests,80-89%,90-100%
+61,"1,4",4,1,1,7,6,9,2,1,6,9,Applied Statistics|Economics,"Applied Statistics, Economics",4 or fewer,Clustered before tests,Concentrated before tests,80-89%,90-100%
+62,"1,3",5,2,1,7,3,8,1,1,8,7,Applied Statistics|Computer Science,"Applied Statistics, Computer Science",5 or more,Spread evenly,Concentrated before tests,90-100%,90-100%
+63,1,6,1,1,10,7,10,3,2,4,10,Applied Statistics,Applied Statistics,5 or more,Clustered before tests,Concentrated before tests,70-79%,80-89%
+64,"1,2",5,1,3,8,6,6,1,1,7,8,Applied Statistics|Mathematics,"Applied Statistics, Mathematics",5 or more,Clustered before tests,Varies with workload,90-100%,90-100%
+65,4,4,3,3,7,8,7,1,1,8,7,Economics,Economics,4 or fewer,Varies by course,Varies with workload,90-100%,90-100%
+66,"1,4",5,3,1,9,6,10,3,1,3,8,Applied Statistics|Economics,"Applied Statistics, Economics",5 or more,Varies by course,Concentrated before tests,70-79%,90-100%
