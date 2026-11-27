@@ -1,33 +1,44 @@
-STA304 - Group Project
+# STA304 Group Project
 
-The Impact of Syllabus Assessment Weightings on Academic Performance
+## The Impact of Syllabus Assessment Weightings on Academic Performance
 
-## STA304 Shiny App
+## Live app
 
-**The Impact of Syllabus Assessment Weightings on Academic Performance**
+[Open the deployed STA304 Shiny app](https://harsh-dhabalia-sta304-group-26.share.connect.posit.cloud).
 
-This Python Shiny app presents the study's three main research questions interactively:
+## App overview
 
-- perceived fairness in exam-heavy versus non-exam-heavy courses,
-- relationships among stress and competing deadlines, fairness, and control,
-- study routines across deadline patterns.
+The Python Shiny app presents three interactive analyses:
 
-### Run locally
+- **Perceived fairness:** compares students' paired fairness ratings for exam-heavy and non-exam-heavy courses.
+- **Stress and deadlines:** explores relationships between stress, competing deadlines, fairness, and control, with optional regression and confidence bands.
+- **Study routine:** compares study routines across assessment deadline patterns and reports a permutation chi-square test.
+
+The **About** tab describes the study, research questions, sampling approach, and limitations.
+
+## Run locally
+
+Use Python 3.11 and install the app dependencies:
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 data_prep.py
 python3 -m shiny run app.py --reload
 ```
 
-Open the local URL printed by Shiny.
+Open the local URL printed by Shiny. The app reads its data from `data/survey_clean.csv`.
 
-### Data privacy
+Run the test suite with:
 
-`data-raw/survey_raw.csv` contains the original username export and is intentionally ignored. The public app uses only `data/survey_clean.csv`, which replaces identities with anonymous respondent numbers and contains no `studentID` column.
+```bash
+python3 -m unittest discover -s tests
+```
 
-Before making this repository public, verify that the raw CSV and usernames have never appeared in git history. If they have, rewrite or re-create the repository history as advised by the TA.
+## Data privacy
 
-### Team
+`data-raw/survey_raw.csv` is intentionally excluded from git. It is needed only to regenerate the anonymized `data/survey_clean.csv` using `python3 data_prep.py`; it is not required to run the app. The app and deployment use the cleaned CSV, which assigns respondent numbers and removes the `studentID` column.
 
-Isabel Campuzano, Harsh Dhabalia, Kashish Panchal, Mughil Saravanakumar
+Before making this repository public, verify that the raw CSV and identifying information have never appeared in git history. If they have, rewrite or re-create the repository history as advised by the TA.
+
+## Team
+
+Isabel Campuzano, Harsh Dhabalia, Kashish Panchal, and Mughil Saravanakumar
